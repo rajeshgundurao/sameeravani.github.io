@@ -950,23 +950,62 @@ a:hover {
   font-size: 0.9em;
 }
 
-.reader-markdown table {
+/* Table wrapping and styling — strictly stays within 100% width with no horizontal scrollbar */
+.reader-markdown .table-wrapper {
   width: 100%;
-  border-collapse: collapse;
-  margin: 2em 0;
-  font-size: 1em;
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 1.5em 0;
+  border-radius: var(--radius-sm);
+  box-sizing: border-box;
 }
 
-.reader-markdown th, .reader-markdown td {
+.reader-markdown table {
+  width: 100%;
+  max-width: 100%;
+  border-collapse: collapse;
+  margin: 1.5em 0;
+  font-size: 0.95em;
+  table-layout: fixed;
+  box-sizing: border-box;
+}
+
+.reader-markdown th,
+.reader-markdown td {
   border: 1px solid var(--border);
-  padding: 12px;
+  padding: 8px 10px;
   text-align: left;
-  font-size: 1em;
+  font-size: 0.95em;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  vertical-align: top;
+  box-sizing: border-box;
 }
 
 .reader-markdown th {
   background-color: var(--bg-secondary);
-  font-weight: 600;
+  font-weight: 700;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+/* 4-column tables (such as Padaparichaya and Vyakarana analysis) width distribution */
+.reader-markdown table tr > th:first-child:nth-last-child(4),
+.reader-markdown table tr > td:first-child:nth-last-child(4) {
+  width: 24%;
+}
+.reader-markdown table tr > th:first-child:nth-last-child(4) + th,
+.reader-markdown table tr > td:first-child:nth-last-child(4) + td {
+  width: 12%;
+  text-align: center;
+}
+.reader-markdown table tr > th:first-child:nth-last-child(4) + th + th,
+.reader-markdown table tr > td:first-child:nth-last-child(4) + td + td {
+  width: 38%;
+}
+.reader-markdown table tr > th:first-child:nth-last-child(4) + th + th + th,
+.reader-markdown table tr > td:first-child:nth-last-child(4) + td + td + td {
+  width: 26%;
 }
 
 /* Reader navigation buttons */

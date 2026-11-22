@@ -45,34 +45,27 @@ export const stripMarkdown = (text: string): string => {
 };
 
 /**
- * Checks whether a line is a speaker header (e.g. सञ्जय उवाच, श्री भगवानुवाच, अर्जुन उवाच, Sanjaya uvaca).
+ * Checks whether a line is a speaker header (e.g. सञ्जय उवाच, श्रीभगवानुवाच, मैत्रेय उवाच—, देवहूतिरुवाच, Sanjaya uvāca).
  */
 export const isSpeakerLine = (line: string): boolean => {
   const clean = stripMarkdown(line);
   if (!clean) return false;
 
-  // Sanskrit / Devanagari speaker lines
-  if (
-    /^(?:श्री\s*)?(?:भगवान्?|सञ्जय|संजय|अर्जुन|धृतराष्ट्र|भीष्म|द्रोण|विदुर|गान्धारी|कुन्ती|युधिष्ठिर|भीम|नकुल|सहदेव|सूत|शौनक|ब्रह्मा|रुद्र|इन्द्र|नारद|कपिल|ऋषि|ऋषयः?|देव)\s*(?:उवाच|ऊचुः|उवाचुः):?$/i.test(
-      clean
-    )
-  ) {
+  const normalized = clean.replace(/[\s—–\-:।॥|]+$/, '').trim();
+  if (!normalized) return false;
+
+  // Sanskrit / Devanagari speaker lines (including sandhi forms like देवहूतिरुवाच, श्रीभगवानुवाच)
+  if (/(?:उवाच|[ुू]वाच|ऊचुः|[ुू]चुः|उवाचुः|[ुू]वाचुः)$/.test(normalized)) {
     return true;
   }
 
-  if (
-    clean.endsWith('उवाच') ||
-    clean.endsWith('उवाच:') ||
-    clean.endsWith('ऊचुः') ||
-    clean.endsWith('ऊचुः:') ||
-    clean.endsWith('उवाचुः') ||
-    clean.endsWith('उवाचुः:')
-  ) {
-    return true;
-  }
+  // Kannada / Telugu / Tamil speaker lines
+  if (/(?:ಉವಾಚ|ುವಾಚ|ಊಚುಃ)$/.test(normalized)) return true;
+  if (/(?:ఉవాచ|ువాచ|ఊచుః)$/.test(normalized)) return true;
+  if (/(?:உவாச)$/.test(normalized)) return true;
 
   // English / IAST transliteration patterns (e.g. Sanjaya uvāca, Arjuna said, Lord Krishna said)
-  if (/^[A-Z][a-zA-Z\s]+(?:uvāca|uvaca|said|spoke):?$/i.test(clean)) {
+  if (/^[A-Z][a-zA-Z\s]+(?:uvāca|uvaca|said|spoke)$/i.test(normalized)) {
     return true;
   }
 

@@ -237,10 +237,10 @@ export const ArticleViewer: React.FC<ArticleViewerProps> = ({
       </div>
 
       <div
+        className="article-page-container article-page-wrapper"
         style={{
           maxWidth: '880px',
           margin: '0 auto',
-          padding: '24px 20px',
         }}
       >
         {/* Top Header Bar (Non-sticky) */}
@@ -417,6 +417,7 @@ export const ArticleViewer: React.FC<ArticleViewerProps> = ({
 
           {/* Article Title */}
           <h1
+            className="article-main-title"
             style={{
               fontSize: '2.1rem',
               fontWeight: '800',

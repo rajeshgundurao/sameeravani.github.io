@@ -13,9 +13,16 @@ export interface ShlokaIndexItem {
 export const parseShlokas = (content: string): ShlokaIndexItem[] => {
   if (!content) return [];
 
+  // Normalize speaker lines that appear before a shloka header:
+  // e.g. "**मैत्रेय उवाच—**\n\n**श्लोकः ९**" -> "**श्लोकः ९**\n\n**मैत्रेय उवाच—**"
+  const normalizedContent = content.replace(
+    /((?:(?:\*\*|\*)[^\n*]*(?:उवाच|[ुू]वाच|ऊचुः|[ुू]चुः|उवाचुः|[ुू]वाचुः|uvāca|uvaca|said|spoke)[^\n*]*(?:\*\*|\*)|^[^\n#|*\-][^\n]*(?:उवाच|[ुू]वाच|ऊचुः|[ुू]चुः|उवाचुः|[ुू]वाचुः|uvāca|uvaca|said|spoke)[^\n]*))\s*\r?\n\s*(\*\*(?:श्लोकः?|मन्त्रः?)\s*[०-९\d]+[^\n]*|##\s*(?:उपनिषत्\s*(?:\\?[-–—:])*\s*)?(?:श्लोकः?|मन्त्रः?)\s*(?:\\?[-–—:])*\s*[०-९\d]+[^\n]*)/gmi,
+    '$2\n\n$1'
+  );
+
   // First try parsing structured shloka blocks starting with **श्लोक...**, **मन्त्र...**, or ## [उपनिषत् - ]श्लोक...
   const shlokaBlockRegex = /(?=\*\*(?:श्लोकः?|मन्त्रः?)\s*[०-९\d]+|##\s*(?:उपनिषत्\s*(?:\\?[-–—:])*\s*)?(?:श्लोकः?|मन्त्रः?)\s*(?:\\?[-–—:])*\s*[०-९\d]+)/;
-  const blocks = content.split(shlokaBlockRegex).filter(b => b.trim().length > 0);
+  const blocks = normalizedContent.split(shlokaBlockRegex).filter(b => b.trim().length > 0);
 
   if (blocks.length > 1 || (blocks.length === 1 && (blocks[0].includes('श्लोक') || blocks[0].includes('मन्त्र')))) {
     const items: ShlokaIndexItem[] = [];

@@ -62,9 +62,16 @@ export interface ParsedShloka {
 export const parseChapterShlokas = (content: string): ParsedShloka[] => {
   if (!content) return [];
 
+  // Normalize speaker lines that appear before a shloka header:
+  // e.g. "**मैत्रेय उवाच—**\n\n**श्लोकः ९**" -> "**श्लोकः ९**\n\n**मैत्रेय उवाच—**"
+  const normalizedContent = content.replace(
+    /((?:(?:\*\*|\*)[^\n*]*(?:उवाच|[ुू]वाच|ऊचुः|[ुू]चुः|उवाचुः|[ुू]वाचुः|uvāca|uvaca|said|spoke)[^\n*]*(?:\*\*|\*)|^[^\n#|*\-][^\n]*(?:उवाच|[ुू]वाच|ऊचुः|[ुू]चुः|उवाचुः|[ुू]वाचुः|uvāca|uvaca|said|spoke)[^\n]*))\s*\r?\n\s*(\*\*(?:श्लोकः?|मन्त्रः?)\s*[०-९\d]+[^\n]*|##\s*(?:उपनिषत्\s*(?:\\?[-–—:])*\s*)?(?:श्लोकः?|मन्त्रः?)\s*(?:\\?[-–—:])*\s*[०-९\d]+[^\n]*)/gmi,
+    '$2\n\n$1'
+  );
+
   // Match blocks starting with **श्लोकः <num>**, **मन्त्रः <num>**, or ## [उपनिषत् - ]श्लोकः <num>
   const shlokaBlockRegex = /(?=\*\*(?:श्लोकः?|मन्त्रः?)\s*[०-९\d]+|##\s*(?:उपनिषत्\s*(?:\\?[-–—:])*\s*)?(?:श्लोकः?|मन्त्रः?)\s*(?:\\?[-–—:])*\s*[०-९\d]+)/;
-  const blocks = content.split(shlokaBlockRegex).filter(b => b.trim().length > 0);
+  const blocks = normalizedContent.split(shlokaBlockRegex).filter(b => b.trim().length > 0);
 
   const parsedShlokas: ParsedShloka[] = [];
   let preamble = '';
@@ -121,6 +128,14 @@ export const parseChapterShlokas = (content: string): ParsedShloka[] => {
       const words = cleanVerseWithoutDanda.split(/\s+/).filter(w => w && w !== '।' && w !== '॥' && w !== '-');
       const firstWords = words.length > 0 ? `${words.slice(0, 4).join(' ')}...` : `Shloka ${number}`;
 
+      let rawMarkdown = block.replace(/(\r?\n[ \t]*){3,}/g, '\n\n');
+      if (speaker && !rawMarkdown.includes(speaker)) {
+        rawMarkdown = rawMarkdown.replace(
+          /((\*\*(?:श्लोकः?|मन्त्रः?)\s*[०-९\d]+|##\s*(?:उपनिषत्\s*(?:\\?[-–—:])*\s*)?(?:श्लोकः?|मन्त्रः?)\s*(?:\\?[-–—:])*\s*[०-९\d]+)[^\n]*)/,
+          `$1  \n**${speaker}**`
+        );
+      }
+
       parsedShlokas.push({
         index: parsedShlokas.length,
         number,
@@ -128,7 +143,7 @@ export const parseChapterShlokas = (content: string): ParsedShloka[] => {
         firstWords,
         fullVerse,
         verseLines,
-        rawMarkdown: block,
+        rawMarkdown,
         preamble: parsedShlokas.length === 0 && preamble ? preamble : undefined
       });
     }
@@ -570,9 +585,22 @@ export const ShlokaListView: React.FC<ShlokaListViewProps> = ({
                 </div>
 
                 {/* Verse lines or Initial Words preview snippet */}
-                {shloka.verseLines && shloka.verseLines.length > 0 && (
+                {(shloka.speaker || (shloka.verseLines && shloka.verseLines.length > 0)) && (
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '4px', marginTop: isPartMode ? '2px' : '0' }}>
-                    {shloka.verseLines.map((line, lIdx) => (
+                    {shloka.speaker && (
+                      <div
+                        style={{
+                          fontSize: isPartMode ? '0.95rem' : '1.08rem',
+                          fontWeight: 700,
+                          color: 'var(--accent)',
+                          marginBottom: '2px',
+                          fontFamily: 'var(--font-lora)'
+                        }}
+                      >
+                        {shloka.speaker}
+                      </div>
+                    )}
+                    {shloka.verseLines && shloka.verseLines.map((line, lIdx) => (
                       <div
                         key={lIdx}
                         style={{
@@ -1114,7 +1142,9 @@ export const SingleShlokaViewer: React.FC<SingleShlokaViewerProps> = ({
           padding: '24px 28px',
           borderRadius: 'var(--radius-lg)',
           border: '1px solid var(--border)',
-          boxShadow: 'var(--shadow-md)'
+          boxShadow: 'var(--shadow-md)',
+          maxWidth: '100%',
+          boxSizing: 'border-box'
         }}
       >
         <ReactMarkdown
@@ -1127,7 +1157,12 @@ export const SingleShlokaViewer: React.FC<SingleShlokaViewerProps> = ({
                 resolvedSrc = `${import.meta.env.BASE_URL}${src}`;
               }
               return <img src={resolvedSrc} {...props} style={{ maxWidth: '100%', height: 'auto' }} />;
-            }
+            },
+            table: ({ node, ...props }) => (
+              <div className="table-wrapper" style={{ width: '100%', maxWidth: '100%', overflowX: 'hidden', margin: '1.5em 0' }}>
+                <table {...props} />
+              </div>
+            )
           }}
         >
           {isPart

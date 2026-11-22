@@ -1975,7 +1975,12 @@ export const Reader: React.FC<ReaderProps> = ({
                                   resolvedSrc = `${import.meta.env.BASE_URL}${src}`;
                                 }
                                 return <img src={resolvedSrc} {...props} style={{ maxWidth: '100%', height: 'auto' }} />;
-                              }
+                              },
+                              table: ({ node, ...props }) => (
+                                <div className="table-wrapper" style={{ width: '100%', maxWidth: '100%', overflowX: 'hidden', margin: '1.5em 0' }}>
+                                  <table {...props} />
+                                </div>
+                              )
                             }}
                           >
                             {parsedShlokas.some(s => s.number.toLowerCase().includes('part') || s.number.toLowerCase().includes('topic') || s.number.toLowerCase().includes('section'))
