@@ -2,2834 +2,3026 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://sameeravani-books.web.app/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/bhagavad-gita/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/bhagavad-gita/english/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/bhagavad-gita/english/arjuna-vishada-yoga/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/arjuna-vishada-yoga/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/arjuna-vishada-yoga-part-1/</loc>
+    <lastmod>2026-08-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/sankhya-yoga/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/arjuna-vishada-yoga-part-2/</loc>
+    <lastmod>2026-08-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/arjuna-vishada-yoga-part-3/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/arjuna-vishada-yoga-part-4/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/arjuna-vishada-yoga-part-5/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/arjuna-vishada-yoga-part-6/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/arjuna-vishada-yoga-part-7/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/arjuna-vishada-yoga-part-8/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/arjuna-vishada-yoga-part-9/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/arjuna-vishada-yoga-part-10/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/sankhya-yoga-part-1/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/sankhya-yoga-part-2/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/sankhya-yoga-part-3/</loc>
+    <lastmod>2026-09-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/sankhya-yoga-part-4/</loc>
+    <lastmod>2026-09-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/sankhya-yoga-part-5/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/sankhya-yoga-part-6/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/sankhya-yoga-part-7/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/sankhya-yoga-part-8/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/sankhya-yoga-part-9/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/sankhya-yoga-part-10/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/sankhya-yoga-part-11/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/sankhya-yoga-part-12/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/sankhya-yoga-part-13/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/sankhya-yoga-part-14/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/bhagavad-gita/sanskrit/sankhya-yoga-part-15/</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/bhagavad-gita/hindi/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/bhagavad-gita/hindi/arjuna-vishada-yoga/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/bhagavad-gita/kannada/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/bhagavad-gita/kannada/arjuna-vishada-yoga/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/bhagavad-gita/tamil/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/bhagavad-gita/tamil/arjuna-vishada-yoga/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/bhagavad-gita/telugu/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/bhagavad-gita/telugu/arjuna-vishada-yoga/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/english/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/english/ad1-pd1-adh1-pt1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/english/ad2-pd1-adh1-top1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-23</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/english/ad2-pd1-adh2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/sanskrit/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/sanskrit/ad1-pd1-adh1-pt1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/sanskrit/ad2-pd1-adh1-top1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-23</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/sanskrit/ad2-pd1-adh2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/hindi/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/hindi/ad1-pd1-adh1-pt1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/hindi/ad2-pd1-adh1-top1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-23</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/hindi/ad2-pd1-adh2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/kannada/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/kannada/ad1-pd1-adh1-pt1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/kannada/ad2-pd1-adh1-top1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-23</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/kannada/ad2-pd1-adh2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/tamil/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/tamil/ad1-pd1-adh1-pt1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/tamil/ad2-pd1-adh1-top1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-23</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/tamil/ad2-pd1-adh2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/telugu/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/telugu/ad1-pd1-adh1-pt1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/telugu/ad2-pd1-adh1-top1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-23</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyaya-sudha/telugu/ad2-pd1-adh2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/brahmasutram/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/brahmasutram/english/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/brahmasutram/english/ad1-pd1-adh1-pt1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-09-15</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/brahmasutram/sanskrit/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/brahmasutram/sanskrit/ad1-pd1-adh1-pt1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-09-15</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/brahmasutram/sanskrit/ad3-pd2-adh1-pt1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-26</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/brahmasutram/sanskrit/ad3-pd3-adh1-pt1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-02</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/brahmasutram/hindi/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/brahmasutram/hindi/ad1-pd1-adh1-pt1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-09-15</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/brahmasutram/kannada/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/brahmasutram/kannada/ad1-pd1-adh1-pt1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-09-15</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/brahmasutram/tamil/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/brahmasutram/tamil/ad1-pd1-adh1-pt1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-09-15</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/brahmasutram/telugu/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/brahmasutram/telugu/ad1-pd1-adh1-pt1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-09-15</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/english/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/english/raghavendra-stotram/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/english/sripadaraja-pancharatna/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/english/stri-dharma/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/sanskrit/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/sanskrit/raghavendra-stotram/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/sanskrit/sripadaraja-pancharatna/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/sanskrit/stri-dharma/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/hindi/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/hindi/raghavendra-stotram/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/hindi/sripadaraja-pancharatna/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/hindi/stri-dharma/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/kannada/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/kannada/raghavendra-stotram/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/kannada/sripadaraja-pancharatna/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/kannada/stri-dharma/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/tamil/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/tamil/raghavendra-stotram/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/tamil/sripadaraja-pancharatna/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/tamil/stri-dharma/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/telugu/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/telugu/raghavendra-stotram/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/telugu/sripadaraja-pancharatna/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/stotra-sangraha/telugu/stri-dharma/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/english/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/english/ch1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/english/ch2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/english/ch3/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/english/ch4/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/english/ch5/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/english/ch6/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/english/ch7/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-24</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/english/ch8/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/english/ch9/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/english/ch10/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/sanskrit/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/sanskrit/ch1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/sanskrit/ch2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/sanskrit/ch3/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-26</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/sanskrit/ch4/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/sanskrit/ch5/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/sanskrit/ch6/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/sanskrit/ch7/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-24</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/sanskrit/ch8/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-09-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/sanskrit/ch9/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/sanskrit/ch10/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-02</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/sanskrit/ch11/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/sanskrit/ch12/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/sanskrit/ch13/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/hindi/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/hindi/ch1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/hindi/ch2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/hindi/ch3/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/hindi/ch4/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/hindi/ch5/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/hindi/ch6/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/hindi/ch7/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-24</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/hindi/ch8/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/hindi/ch9/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/hindi/ch10/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/kannada/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/kannada/ch1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/kannada/ch2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/kannada/ch3/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/kannada/ch4/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/kannada/ch5/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/kannada/ch6/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/kannada/ch7/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/kannada/ch8/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/kannada/ch9/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/kannada/ch10/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/tamil/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/tamil/ch1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/tamil/ch2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/tamil/ch3/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/tamil/ch4/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/tamil/ch5/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/tamil/ch6/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/tamil/ch7/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/tamil/ch8/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/tamil/ch9/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/tamil/ch10/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/telugu/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/telugu/ch1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/telugu/ch2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/telugu/ch3/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/telugu/ch4/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/telugu/ch5/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/telugu/ch6/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/telugu/ch7/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/telugu/ch8/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/telugu/ch9/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/sanskrit-learner/telugu/ch10/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mani-manjari/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mani-manjari/english/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mani-manjari/english/sarga-1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mani-manjari/english/sarga-2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mani-manjari/sanskrit/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mani-manjari/sanskrit/sarga-1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mani-manjari/sanskrit/sarga-2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mani-manjari/hindi/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mani-manjari/hindi/sarga-1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mani-manjari/hindi/sarga-2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mani-manjari/kannada/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mani-manjari/kannada/sarga-1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mani-manjari/kannada/sarga-2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mani-manjari/tamil/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mani-manjari/tamil/sarga-1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mani-manjari/tamil/sarga-2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mani-manjari/telugu/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mani-manjari/telugu/sarga-1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mani-manjari/telugu/sarga-2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-3/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-4/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-5/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-6/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-7/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-8/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-9/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-10/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-11/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-12/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-13/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-14/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-15/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-16/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-17/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-18/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-19/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-20/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-21/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-22/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-23/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-24/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-25/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-26/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-27/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-28/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-29/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-30/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-31/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-32/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/english/sandhi-33/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-3/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-4/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-5/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-6/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-7/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-8/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-9/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-10/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-11/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-12/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-13/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-14/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-15/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-16/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-17/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-18/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-19/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-20/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-21/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-22/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-23/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-24/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-25/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-26/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-27/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-28/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-29/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-30/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-31/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-32/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/sanskrit/sandhi-33/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-3/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-4/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-5/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-6/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-7/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-8/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-9/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-10/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-11/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-12/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-13/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-14/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-15/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-16/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-17/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-18/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-19/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-20/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-21/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-22/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-23/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-24/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-25/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-26/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-27/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-28/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-29/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-30/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-31/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-32/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/hindi/sandhi-33/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-3/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-4/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-5/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-6/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-7/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-8/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-9/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-10/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-11/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-12/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-13/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-14/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-15/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-16/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-17/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-18/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-19/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-20/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-21/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-22/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-23/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-24/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-25/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-26/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-27/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-28/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-26</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-29/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-30/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-31/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-32/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/kannada/sandhi-33/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-3/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-4/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-5/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-6/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-7/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-8/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-9/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-10/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-11/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-12/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-13/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-14/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-15/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-16/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-17/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-18/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-19/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-20/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-21/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-22/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-23/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-24/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-25/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-26/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-27/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-28/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-29/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-30/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-31/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-32/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/tamil/sandhi-33/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-3/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-4/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-5/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-6/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-7/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-8/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-9/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-10/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-11/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-12/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-13/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-14/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-15/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-16/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-17/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-18/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-19/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-20/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-21/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-22/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-23/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-24/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-25/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-26/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-27/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-28/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-29/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-30/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-31/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-32/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/hari-kathamruta-saara/telugu/sandhi-33/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyayamruta/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/nyayamruta/sanskrit/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://sameeravani-books.web.app/books/nyayamruta/sanskrit/paricheda-1-prakarana-1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://sameeravani-books.web.app/books/nyayamruta/sanskrit/paricheda-1-prakarana-1-topic-1/</loc>
+    <lastmod>2026-07-12</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/nyayamruta/sanskrit/paricheda-1-prakarana-1-topic-2/</loc>
+    <lastmod>2026-07-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/nyayamruta/sanskrit/paricheda-1-prakarana-1-topic-3/</loc>
+    <lastmod>2026-07-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/nyayamruta/sanskrit/paricheda-1-prakarana-1-topic-4/</loc>
+    <lastmod>2026-07-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/nyayamruta/sanskrit/paricheda-1-prakarana-1-topic-5/</loc>
+    <lastmod>2026-07-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/nyayamruta/sanskrit/paricheda-1-prakarana-1-topic-6/</loc>
+    <lastmod>2026-07-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/nyayamruta/sanskrit/paricheda-1-prakarana-1-topic-7/</loc>
+    <lastmod>2026-07-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/nyayamruta/sanskrit/paricheda-1-prakarana-1-topic-8/</loc>
+    <lastmod>2026-07-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/nyayamruta/sanskrit/paricheda-1-prakarana-1-topic-9/</loc>
+    <lastmod>2026-10-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mahabharata-tatparya-nirnaya/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mahabharata-tatparya-nirnaya/english/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mahabharata-tatparya-nirnaya/english/ch4/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mahabharata-tatparya-nirnaya/english/ch5/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mahabharata-tatparya-nirnaya/english/ch6/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-09-03</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mahabharata-tatparya-nirnaya/english/ch7/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mahabharata-tatparya-nirnaya/sanskrit/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mahabharata-tatparya-nirnaya/sanskrit/ch4/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mahabharata-tatparya-nirnaya/sanskrit/ch5/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mahabharata-tatparya-nirnaya/sanskrit/ch6/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-09-03</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mahabharata-tatparya-nirnaya/sanskrit/ch7/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mahabharata-tatparya-nirnaya/kannada/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mahabharata-tatparya-nirnaya/kannada/ch4/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-08</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mahabharata-tatparya-nirnaya/kannada/ch5/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mahabharata-tatparya-nirnaya/kannada/ch6/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-09-03</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/mahabharata-tatparya-nirnaya/kannada/ch7/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/english/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/english/skanda-3/</loc>
+    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/english/sk3-ch19/</loc>
+    <lastmod>2026-08-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/english/sk3-ch20/</loc>
+    <lastmod>2026-08-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/english/sk3-ch21/</loc>
+    <lastmod>2026-08-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/english/sk3-ch22/</loc>
+    <lastmod>2026-09-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/english/sk3-ch23/</loc>
+    <lastmod>2026-09-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/english/sk3-ch24/</loc>
     <lastmod>2026-11-22</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/sanskrit/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/sanskrit/skanda-3/</loc>
+    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/sanskrit/sk3-ch19/</loc>
+    <lastmod>2026-08-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/sanskrit/sk3-ch20/</loc>
+    <lastmod>2026-08-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/sanskrit/sk3-ch21/</loc>
+    <lastmod>2026-08-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/sanskrit/sk3-ch22/</loc>
+    <lastmod>2026-09-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/sanskrit/sk3-ch23/</loc>
+    <lastmod>2026-09-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/sanskrit/sk3-ch24/</loc>
     <lastmod>2026-11-22</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/kannada/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/kannada/skanda-3/</loc>
+    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/kannada/sk3-ch19/</loc>
+    <lastmod>2026-08-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/kannada/sk3-ch20/</loc>
+    <lastmod>2026-08-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/kannada/sk3-ch21/</loc>
+    <lastmod>2026-08-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/kannada/sk3-ch22/</loc>
+    <lastmod>2026-09-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/kannada/sk3-ch23/</loc>
+    <lastmod>2026-09-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/books/srimad-bhagavatam/kannada/sk3-ch24/</loc>
     <lastmod>2026-11-22</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/upanishad/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/upanishad/sanskrit/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://sameeravani-books.web.app/books/upanishad/sanskrit/ishavasya-upanishad/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://sameeravani-books.web.app/books/upanishad/sanskrit/ishavasya-ch1/</loc>
+    <lastmod>2026-09-23</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/upanishad/english/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://sameeravani-books.web.app/books/upanishad/english/ishavasya-upanishad/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://sameeravani-books.web.app/books/upanishad/english/ishavasya-ch1/</loc>
+    <lastmod>2026-09-04</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/upanishad/kannada/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://sameeravani-books.web.app/books/upanishad/kannada/ishavasya-upanishad/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://sameeravani-books.web.app/books/upanishad/kannada/ishavasya-ch1/</loc>
+    <lastmod>2026-09-04</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/laghu-siddhanta-kaumudi/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/laghu-siddhanta-kaumudi/sanskrit/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/books/laghu-siddhanta-kaumudi/sanskrit/1/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-20</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/videos/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-07-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/videos/sanskrit-learner/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-07-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/videos/sanskrit-learner/PLn9lLn6rYfjquxmVP8dVvnaYCmiOJcUqe/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-07-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/videos/hari-bhakti-sara/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-07-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/videos/hari-bhakti-sara/PLn9lLn6rYfjrkTXjsYU4PG4nah_qh59U6/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-07-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/videos/dwadasha-stotra/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-07-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/videos/dwadasha-stotra/PLn9lLn6rYfjqxEDGgSAIIM9sd_Ama9Znk/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-07-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/videos/sumadhwa-vijaya/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-07-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/videos/sumadhwa-vijaya/PLn9lLn6rYfjpg4wQ-1lvQuIfpc7lYXBT4/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-07-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/videos/mahabharata-tatparya-nirnaya/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-07-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/videos/mahabharata-tatparya-nirnaya/PLn9lLn6rYfjpWqhmCmTUO_KKTpKHBKpKg/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-07-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://sameeravani-books.web.app/articles/tamil/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://sameeravani-books.web.app/articles/english/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/sanskrit/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sameeravani-books.web.app/articles/hindi/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://sameeravani-books.web.app/articles/tamil/</loc>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/kannada/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/articles/hindi/</loc>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/telugu/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sameeravani-books.web.app/quick-lessons/bhagavad-gita/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/atma-sakshi-manas-tattva/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sameeravani-books.web.app/quick-lessons/bhagavad-gita/atma-sakshi-manas-tattva/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/tamil/atma-sakshi-manas-tattva/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/english/atma-sakshi-manas-tattva/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-24</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/sanskrit/atma-sakshi-manas-tattva/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-24</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/hindi/atma-sakshi-manas-tattva/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/tamil/atma-sakshi-manas-tattva/</loc>
+    <lastmod>2026-08-24</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/kannada/atma-sakshi-manas-tattva/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-24</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/hindi/atma-sakshi-manas-tattva/</loc>
+    <lastmod>2026-08-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/telugu/atma-sakshi-manas-tattva/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-24</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/atma-sakshi-faq/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sameeravani-books.web.app/quick-lessons/bhagavad-gita/atma-sakshi-faq/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/tamil/atma-sakshi-faq/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/english/atma-sakshi-faq/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-24</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/sanskrit/atma-sakshi-faq/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-24</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/hindi/atma-sakshi-faq/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/tamil/atma-sakshi-faq/</loc>
+    <lastmod>2026-08-24</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/kannada/atma-sakshi-faq/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-24</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/hindi/atma-sakshi-faq/</loc>
+    <lastmod>2026-08-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/telugu/atma-sakshi-faq/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-08-24</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/atma-sakshi-faq2/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sameeravani-books.web.app/quick-lessons/bhagavad-gita/atma-sakshi-faq2/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/tamil/atma-sakshi-faq2/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/english/atma-sakshi-faq2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/sanskrit/atma-sakshi-faq2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/hindi/atma-sakshi-faq2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/tamil/atma-sakshi-faq2/</loc>
+    <lastmod>2026-10-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/kannada/atma-sakshi-faq2/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/hindi/atma-sakshi-faq2/</loc>
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/bhagavad-gita/telugu/atma-sakshi-faq2/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sameeravani-books.web.app/articles/sthree-dharma/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-10-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sameeravani-books.web.app/quick-lessons/sthree-dharma/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sameeravani-books.web.app/articles/sthree-dharma/tattvavada-navaprameya/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sameeravani-books.web.app/quick-lessons/sthree-dharma/tattvavada-navaprameya/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sameeravani-books.web.app/articles/sthree-dharma/tamil/tattvavada-navaprameya/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/sthree-dharma/english/tattvavada-navaprameya/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/sthree-dharma/sanskrit/tattvavada-navaprameya/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sameeravani-books.web.app/articles/sthree-dharma/hindi/tattvavada-navaprameya/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://sameeravani-books.web.app/articles/sthree-dharma/tamil/tattvavada-navaprameya/</loc>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/sthree-dharma/kannada/tattvavada-navaprameya/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/articles/sthree-dharma/hindi/tattvavada-navaprameya/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/sthree-dharma/telugu/tattvavada-navaprameya/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sameeravani-books.web.app/articles/sthree-dharma/satkarma-anushtana/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sameeravani-books.web.app/quick-lessons/sthree-dharma/satkarma-anushtana/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sameeravani-books.web.app/articles/sthree-dharma/tamil/satkarma-anushtana/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/sthree-dharma/english/satkarma-anushtana/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/sthree-dharma/sanskrit/satkarma-anushtana/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sameeravani-books.web.app/articles/sthree-dharma/hindi/satkarma-anushtana/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://sameeravani-books.web.app/articles/sthree-dharma/tamil/satkarma-anushtana/</loc>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/sthree-dharma/kannada/satkarma-anushtana/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sameeravani-books.web.app/articles/sthree-dharma/hindi/satkarma-anushtana/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sameeravani-books.web.app/articles/sthree-dharma/telugu/satkarma-anushtana/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
 </urlset>

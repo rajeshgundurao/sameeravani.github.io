@@ -203,36 +203,48 @@ function App() {
       ) : (
         <div style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
           <header style={{ display: 'flex', justifyContent: 'center', padding: '15px', background: 'var(--bg-primary)', borderBottom: '1px solid var(--border)', gap: '15px', flexWrap: 'wrap' }}>
-            <button 
-              onClick={() => {
-                setAppMode('reading');
-                const newUrl = getUrlForRoute(null, null, null);
-                window.history.pushState(null, '', newUrl);
+            <a
+              href={getUrlForRoute(null, null, null)}
+              onClick={(e) => {
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                  e.preventDefault();
+                  setAppMode('reading');
+                  const newUrl = getUrlForRoute(null, null, null);
+                  window.history.pushState(null, '', newUrl);
+                }
               }}
-              style={{ padding: '10px 20px', borderRadius: '20px', border: 'none', background: appMode === 'reading' ? 'var(--accent)' : 'var(--bg-tertiary)', color: appMode === 'reading' ? 'white' : 'var(--text-primary)', fontWeight: 'bold', cursor: 'pointer' }}
+              style={{ padding: '10px 20px', borderRadius: '20px', border: 'none', background: appMode === 'reading' ? 'var(--accent)' : 'var(--bg-tertiary)', color: appMode === 'reading' ? 'white' : 'var(--text-primary)', fontWeight: 'bold', cursor: 'pointer', textDecoration: 'none', display: 'inline-block' }}
             >
               Books Library
-            </button>
-            <button 
-              onClick={() => {
-                setAppMode('video');
-                const newUrl = getVideoUrlForRoute(null, null, null);
-                window.history.pushState(null, '', newUrl);
+            </a>
+            <a
+              href={getVideoUrlForRoute(null, null, null)}
+              onClick={(e) => {
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                  e.preventDefault();
+                  setAppMode('video');
+                  const newUrl = getVideoUrlForRoute(null, null, null);
+                  window.history.pushState(null, '', newUrl);
+                }
               }}
-              style={{ padding: '10px 20px', borderRadius: '20px', border: 'none', background: appMode === 'video' ? 'var(--accent)' : 'var(--bg-tertiary)', color: appMode === 'video' ? 'white' : 'var(--text-primary)', fontWeight: 'bold', cursor: 'pointer' }}
+              style={{ padding: '10px 20px', borderRadius: '20px', border: 'none', background: appMode === 'video' ? 'var(--accent)' : 'var(--bg-tertiary)', color: appMode === 'video' ? 'white' : 'var(--text-primary)', fontWeight: 'bold', cursor: 'pointer', textDecoration: 'none', display: 'inline-block' }}
             >
               Video Library
-            </button>
-            <button 
-              onClick={() => {
-                setAppMode('articles');
-                const newUrl = getArticleUrlForRoute(null, appLanguage);
-                window.history.pushState(null, '', newUrl);
+            </a>
+            <a
+              href={getArticleUrlForRoute(null, appLanguage)}
+              onClick={(e) => {
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                  e.preventDefault();
+                  setAppMode('articles');
+                  const newUrl = getArticleUrlForRoute(null, appLanguage);
+                  window.history.pushState(null, '', newUrl);
+                }
               }}
-              style={{ padding: '10px 20px', borderRadius: '20px', border: 'none', background: (appMode === 'articles' || appMode === 'lessons') ? 'var(--accent)' : 'var(--bg-tertiary)', color: (appMode === 'articles' || appMode === 'lessons') ? 'white' : 'var(--text-primary)', fontWeight: 'bold', cursor: 'pointer' }}
+              style={{ padding: '10px 20px', borderRadius: '20px', border: 'none', background: (appMode === 'articles' || appMode === 'lessons') ? 'var(--accent)' : 'var(--bg-tertiary)', color: (appMode === 'articles' || appMode === 'lessons') ? 'white' : 'var(--text-primary)', fontWeight: 'bold', cursor: 'pointer', textDecoration: 'none', display: 'inline-block' }}
             >
               Articles
-            </button>
+            </a>
           </header>
           <div style={{ flex: 1 }}>
             {appMode === 'reading' ? (

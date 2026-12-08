@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import type { Book, ReadingProgressMap } from '../types';
 import { Search, BookOpen, Layers, ArrowRight } from 'lucide-react';
+import { getUrlForRoute } from '../utils/route';
 
 interface CatalogProps {
   onSelectBook: (bookId: string) => void;
@@ -208,9 +209,26 @@ export const Catalog: React.FC<CatalogProps> = ({
                     const activeLang = book.languages.includes(appLanguage) ? appLanguage : book.languages[0];
                     const displayTitle = book.localized?.[activeLang]?.title || book.title;
                     const displayDesc = book.localized?.[activeLang]?.description || book.description;
+                    const bookHref = getUrlForRoute(book.id, activeLang, null);
                     return (
                       <>
-                        <h2 className="book-title">{displayTitle}</h2>
+                        <h2 className="book-title">
+                          <a
+                            href={bookHref}
+                            onClick={(e) => {
+                              if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                                e.preventDefault();
+                                e.stopPropagation();
+                                onSelectBook(book.id);
+                              } else {
+                                e.stopPropagation();
+                              }
+                            }}
+                            style={{ color: 'inherit', textDecoration: 'none' }}
+                          >
+                            {displayTitle}
+                          </a>
+                        </h2>
                         <p className="book-author">by {book.author}</p>
                         <p className="book-desc">{displayDesc}</p>
                       </>

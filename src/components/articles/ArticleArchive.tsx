@@ -394,11 +394,20 @@ export const ArticleArchive: React.FC<ArticleArchiveProps> = ({
                 const prog = progressMap[article.id];
                 const isCompleted = prog?.completed;
 
+                const articleHref = getArticleUrlForRoute(topic.id, currentLang, article.id);
+
                 return (
-                  <div
+                  <a
                     key={article.id}
+                    href={articleHref}
                     className="archive-article-row"
-                    onClick={() => onSelectArticle(topic, article, currentLang)}
+                    style={{ textDecoration: 'none', color: 'inherit' }}
+                    onClick={(e) => {
+                      if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                        e.preventDefault();
+                        onSelectArticle(topic, article, currentLang);
+                      }
+                    }}
                   >
                     <div style={{ display: 'flex', alignItems: 'center', gap: '18px', flex: 1 }}>
                       <div
@@ -483,7 +492,7 @@ export const ArticleArchive: React.FC<ArticleArchiveProps> = ({
                         <ArrowRight size={17} />
                       </div>
                     </div>
-                  </div>
+                  </a>
                 );
               })}
             </div>
